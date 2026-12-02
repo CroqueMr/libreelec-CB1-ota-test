@@ -13,7 +13,7 @@ if len(raw) != 42 or raw[:2] != b"Ed":
     raise SystemExit("Invalid Minisign recovery public key")
 build = json.loads(Path(identity).read_text(encoding="utf-8"))
 fields = {"schema", "repo", "target", "id", "sequence", "security_epoch", "protocol", "data_epoch", "built_at"}
-if (set(build) != fields or build["schema"] != 1 or build["repo"] != 1388186965
+if (set(build) != fields or build["schema"] != 1 or build["repo"] != 1481056642
         or build["target"] != "Generic.x86_64" or build["protocol"] != 1 or build["id"] != version
         or any(type(build[field]) is not int or build[field] <= 0 for field in ("sequence", "security_epoch", "data_epoch", "built_at"))
         or build["built_at"] > int(time.time()) + 300):

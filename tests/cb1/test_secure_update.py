@@ -19,7 +19,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 MINISIGN = os.environ.get("CB1_MINISIGN_TEST")
 SODIUM = os.environ.get("CB1_SODIUM_PREFIX")
-REPO = 1388186965
+REPO = 1481056642
 sys.path.insert(0,str(ROOT/"packages/sysutils/cb1-secure-update/source"))
 from manager import Manager, GitHub
 from archive_contract import describe

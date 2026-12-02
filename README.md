@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Disposable OTA test repository. These builds trust only this repository and its test keys.
+> Production releases are published at https://github.com/CroqueMr/libreelec-CB1.
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/cb1/images/libreelec-cb1-header-anthracite.png">
