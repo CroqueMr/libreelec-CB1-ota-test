@@ -2,41 +2,8 @@
   "schema": 1,
   "repo": 1481056642,
   "key_epoch": 1,
-  "sequence": 9,
-  "issued": 1796243987,
+  "sequence": 10,
+  "issued": 1796244669,
   "key_id": "lab-release",
-  "entries": [
-    {
-      "id": "CB1-OTA-Test-E",
-      "version": "CB1-OTA-Test-E",
-      "sequence": 5,
-      "security_epoch": 1,
-      "protocol": 1,
-      "data_epoch": 1,
-      "preview": false,
-      "date": 1796243793,
-      "github_release_id": 466856310,
-      "manifest_asset_id": 823992767,
-      "manifest_sig_asset_id": 823992793,
-      "archive_bytes": 820285440,
-      "manifest_sha256": "5de3749b50b3642b65bbf3d957521e11065818529be3ff2fe828284f61b4a911",
-      "notes": "Disposable OTA qualification build based on CB1-R1.4.0. Test repository and keys only."
-    },
-    {
-      "id": "CB1-OTA-Test-F",
-      "version": "CB1-OTA-Test-F",
-      "sequence": 6,
-      "security_epoch": 1,
-      "protocol": 1,
-      "data_epoch": 1,
-      "preview": true,
-      "date": 1796243986,
-      "github_release_id": 466858101,
-      "manifest_asset_id": 824005138,
-      "manifest_sig_asset_id": 824005179,
-      "archive_bytes": 820285440,
-      "manifest_sha256": "85a251ff5c098aeec8c60ff15ca1039d1d8878991424d6422e2445cf2c13ba70",
-      "notes": "Disposable OTA qualification build based on CB1-R1.4.0. Test repository and keys only."
-    }
-  ]
+  "entries": []
 }
