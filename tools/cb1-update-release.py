@@ -16,7 +16,7 @@ import tempfile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "packages/sysutils/cb1-secure-update/source"))
 from archive_contract import components, describe
 
-REPO = 1388186965
+REPO = 1481056642
 
 
 def load(path):

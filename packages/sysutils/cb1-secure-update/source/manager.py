@@ -21,7 +21,7 @@ import urllib.request
 sys.path.insert(0, "/usr/lib/cb1-update")
 from archive_contract import CHUNK, components, describe
 
-REPO_ID = 1388186965
+REPO_ID = 1481056642
 API = "https://api.github.com"
 REF = "cb1-update-catalogue"
 HOSTS = {"api.github.com", "raw.githubusercontent.com", "github.com",

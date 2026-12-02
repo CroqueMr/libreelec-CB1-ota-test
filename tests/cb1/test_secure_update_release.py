@@ -43,7 +43,7 @@ class CatalogueCommand(unittest.TestCase):
             folder = Path(name)
             policy = folder/"policy.json"
             output = folder/"catalogue.json"
-            root = {"schema":1,"repo":1388186965,"epoch":2,"issued":100,
+            root = {"schema":1,"repo":1481056642,"epoch":2,"issued":100,
                     "security_floor":1,"keys":[{"id":"release","public_key":"fixture"}],"revoked":[]}
             policy.write_text(json.dumps(root))
             command = [sys.executable, str(ROOT/"tools/cb1-update-release.py"), "catalogue",
@@ -70,7 +70,7 @@ class ReleaseContract(unittest.TestCase):
         system = self.root/"system"
         for folder in ("usr/share/cb1-update", "etc/cb1-update", "usr/bin"):
             (system/folder).mkdir(parents=True)
-        build = {"schema":1,"repo":1388186965,"target":"Generic.x86_64","protocol":1,
+        build = {"schema":1,"repo":1481056642,"target":"Generic.x86_64","protocol":1,
                  "id":"CB1-TEST","sequence":1,"security_epoch":1,"data_epoch":1,"built_at":int(time.time())}
         self.build = self.root/"build.json"
         self.build.write_text(json.dumps(build))
